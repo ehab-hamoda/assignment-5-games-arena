@@ -1,0 +1,1703 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Games website</title>
+    <link rel="stylesheet" href="vendor/fontawesome/css/fontawesome.min.css" />
+    <link rel="stylesheet" href="vendor/fontawesome/css/solid.min.css" />
+    <link rel="stylesheet" href="vendor/fontawesome/css/regular.min.css" />
+    <link rel="stylesheet" href="vendor/fontawesome/css/brands.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body
+    data-bs-spy="scroll"
+    data-bs-target="#navbar-example2"
+    data-bs-root-margin="0px 0px -40%"
+    data-bs-smooth-scroll="true"
+    class="scrollspy-example bg-1"
+    tabindex="0"
+  >
+    <!-- start header -->
+    <header id="scroll1">
+      <!-- start navbar -->
+      <nav
+        class="navbar navbar-expand-lg bg-1 fg-2 py-4 fixed-top"
+        id="navbar-example2"
+        data-bs-theme="dark"
+      >
+        <div class="container">
+          <a
+            class="navbar-brand d-flex column-gap-3 justify-content-center align-items-center"
+            href="#scroll1"
+          >
+            <i class="fa-solid fa-gamepad fs-lg brand-icon"></i>
+            <span class="fs-lg">GameArena</span>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#navbarText"
+            aria-controls="navbarText"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="navbarText"
+            aria-labelledby="navbarTextLabel"
+          >
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="navbarTextLabel">Menu</h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="offcanvas-body flex-grow-1 align-items-lg-center">
+              <ul class="navbar-nav me-auto mb-2 mb-lg-0 text-capitalize">
+                <li class="nav-item pb-5 pb-lg-0">
+                  <a class="nav-link active" aria-current="page" href="#scroll1"
+                    >Home</a
+                  >
+                </li>
+                <li class="nav-item pb-5 pb-lg-0">
+                  <a class="nav-link text-uppercase" href="#scroll2"
+                    >our games</a
+                  >
+                </li>
+                <li class="nav-item pb-5 pb-lg-0">
+                  <a class="nav-link" href="#scroll3">what we do</a>
+                </li>
+                <li class="nav-item pb-5 pb-lg-0">
+                  <a class="nav-link" href="#scroll4">our team</a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" href="#scroll5">contact us</a>
+                </li>
+              </ul>
+              <div
+                class="sign d-flex flex-column row-gap-10 justify-content-start flex-lg-row justify-content-lg-center align-items-lg-center column-gap-lg-4 pt-7 pt-lg-0"
+              >
+                <span class="d-flex align-items-center column-gap-3">
+                  <i class="fa-regular fa-bell"></i>
+                  <span class="d-lg-none">Notifications</span>
+                </span>
+                <span class="d-flex align-items-center column-gap-3">
+                  <i class="fa-regular fa-message"></i>
+                  <span class="d-lg-none">Messages</span>
+                </span>
+                <button
+                  type="button"
+                  class="btn text-capitalize px-7 py-2 fw-bold"
+                >
+                  sign in
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+      <!-- end navbar -->
+
+      <!-- start hero section -->
+      <section
+        class="hero min-vh-100 d-flex justify-content-center align-items-center"
+      >
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6">
+              <div class="hero-content fg-white text-center text-lg-start">
+                <h1>
+                  THE ULTIMATE<br />
+                  <span>GAMING</span><br />
+                  EXPERIENCE
+                </h1>
+                <p>
+                  Join millions of gamers worldwide in the most competitive
+                  eSports tournaments. Experience next-level gaming with
+                  cutting-edge technology and endless possibilities.
+                </p>
+                <div class="buttons">
+                  <button type="button" class="btn start text-capitalize">
+                    start gaming now
+                  </button>
+                  <button type="button" class="btn watch text-capitalize">
+                    watch tournaments
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="image-wrapper p-8 p-lg-12 position-relative">
+                <div class="image-card rounded-9">
+                  <img
+                    src="images/hero/hero-img.png"
+                    class="d-block"
+                    alt="GameArena hero showcase"
+                  />
+                </div>
+                <div
+                  class="active-players d-flex justify-content-center align-items-center position-absolute"
+                >
+                  <i class="fa-solid fa-trophy"></i>
+                  <div class="d-flex flex-column">
+                    <span class="players-label">Active Players</span>
+                    <span class="players-count">2.5M+</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- end hero section -->
+    </header>
+    <!-- end header -->
+
+    <main>
+      <!-- start our games -->
+      <section class="games py-section" id="scroll2">
+        <div class="container">
+          <div class="title text-center mb-10">
+            <span class="text-uppercase fs-lg butterfly">our games</span>
+            <h2 class="text-capitalize fs-4xl pt-5">our latest games</h2>
+          </div>
+
+          <div id="carouselExampleContent" class="carousel slide">
+            <div class="carousel-inner rounded-9">
+              <div class="carousel-item active">
+                <div
+                  class="d-flex flex-column justify-content-center py-9 rounded-9 bg-transparent"
+                >
+                  <div class="row justify-content-center">
+                    <div class="col-12 col-md-6 col-lg-3 flex-grow-1">
+                      <div class="image-card position-relative overflow-hidden">
+                        <div class="image-inner">
+                          <img
+                            src="images/latest-games/latest-games-1.png"
+                            class="w-100 d-block"
+                            alt="Alien Companions"
+                          />
+                        </div>
+                        <div class="card-layer">
+                          <div
+                            class="desc-top position-absolute d-flex align-items-center gap-4"
+                          >
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-gamepad"></i>
+                              <span class="text-uppercase">adventure</span>
+                            </span>
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-users"></i>
+                              <span class="text-uppercase">multiplayers</span>
+                            </span>
+                          </div>
+                          <div class="desc-bottom position-absolute">
+                            <span class="fg-contrast-inverse fw-bold fs-lg"
+                              >Alien Companions</span
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3 flex-grow-1">
+                      <div class="image-card position-relative overflow-hidden">
+                        <div class="image-inner">
+                          <img
+                            src="images/latest-games/latest-games-2.png"
+                            class="w-100 d-block"
+                            alt="Cyber Run 2099"
+                          />
+                        </div>
+                        <div class="card-layer">
+                          <div
+                            class="desc-top position-absolute d-flex align-items-center gap-4 fs-xs"
+                          >
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-flag-checkered"></i>
+                              <span class="text-uppercase">racing</span>
+                            </span>
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-bolt"></i>
+                              <span class="text-uppercase">sci-fi</span>
+                            </span>
+                          </div>
+                          <div class="desc-bottom position-absolute">
+                            <span class="fg-contrast-inverse fw-bold fs-lg"
+                              >Cyber Run 2099</span
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3 flex-grow-1">
+                      <div class="image-card position-relative overflow-hidden">
+                        <div class="image-inner">
+                          <img
+                            src="images/latest-games/latest-games-3.png"
+                            class="w-100 d-block"
+                            alt="The Legend of Zelda: Tears of the Kingdom"
+                          />
+                        </div>
+                        <div class="card-layer">
+                          <div
+                            class="desc-top position-absolute d-flex align-items-center gap-4 fs-xs"
+                          >
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-brands fa-discord"></i>
+                              <span class="text-uppercase">ACTION</span>
+                            </span>
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-microchip"></i>
+                              <span class="text-uppercase">GEFORCE</span>
+                            </span>
+                          </div>
+                          <div class="desc-bottom position-absolute">
+                            <span class="fg-contrast-inverse fw-bold fs-lg"
+                              >The Legend of Zelda: Tears of the Kingdom</span
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="d-flex flex-column justify-content-center py-9 rounded-9"
+                >
+                  <div class="row justify-content-center">
+                    <div class="col-12 col-md-6 col-lg-3 flex-grow-1">
+                      <div class="image-card position-relative overflow-hidden">
+                        <div class="image-inner">
+                          <img
+                            src="images/latest-games/latest-games-4.png"
+                            class="w-100 d-block"
+                            alt="Aetheria Chronicles"
+                          />
+                        </div>
+                        <div class="card-layer">
+                          <div
+                            class="desc-top position-absolute d-flex align-items-center gap-4 fs-xs"
+                          >
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-shield-halved"></i>
+                              <span class="text-uppercase">RPG</span>
+                            </span>
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-wand-magic-sparkles"></i>
+                              <span class="text-uppercase">FANTASY</span>
+                            </span>
+                          </div>
+                          <div class="desc-bottom position-absolute">
+                            <span class="fg-contrast-inverse fw-bold fs-lg"
+                              >Aetheria Chronicles</span
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3 flex-grow-1">
+                      <div class="image-card position-relative overflow-hidden">
+                        <div class="image-inner">
+                          <img
+                            src="images/latest-games/latest-games-5.png"
+                            class="w-100 d-block"
+                            alt="Warfront Protocol"
+                          />
+                        </div>
+                        <div class="card-layer">
+                          <div
+                            class="desc-top position-absolute d-flex align-items-center gap-4 fs-xs"
+                          >
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-crosshairs"></i>
+                              <span class="text-uppercase">SHOOTER</span>
+                            </span>
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-user-group"></i>
+                              <span class="text-uppercase">CO-OP</span>
+                            </span>
+                          </div>
+                          <div class="desc-bottom position-absolute">
+                            <span class="fg-contrast-inverse fw-bold fs-lg"
+                              >Warfront Protocol</span
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3 flex-grow-1">
+                      <div class="image-card position-relative overflow-hidden">
+                        <div class="image-inner">
+                          <img
+                            src="images/latest-games/latest-games-6.png"
+                            class="w-100 d-block"
+                            alt="Shot Striker"
+                          />
+                        </div>
+                        <div class="card-layer">
+                          <div
+                            class="desc-top position-absolute d-flex align-items-center gap-4 fs-xs"
+                          >
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-dragon"></i>
+                              <span class="text-uppercase">FOOTBALL</span>
+                            </span>
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-star"></i>
+                              <span class="text-uppercase">FANTASY</span>
+                            </span>
+                          </div>
+                          <div class="desc-bottom position-absolute">
+                            <span class="fg-contrast-inverse fw-bold fs-lg"
+                              >Shot Striker</span
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="d-flex flex-column justify-content-center py-9 rounded-9"
+                >
+                  <div class="row justify-content-center">
+                    <div class="col-12 col-md-6 col-lg-3 flex-grow-1">
+                      <div class="image-card position-relative overflow-hidden">
+                        <div class="image-inner">
+                          <img
+                            src="images/latest-games/latest-games-7.png"
+                            class="w-100 d-block"
+                            alt="Epic Gaming League"
+                          />
+                        </div>
+                        <div class="card-layer">
+                          <div
+                            class="desc-top position-absolute d-flex align-items-center gap-4 fs-xs"
+                          >
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-trophy"></i>
+                              <span class="text-uppercase">SPORTS</span>
+                            </span>
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-fire"></i>
+                              <span class="text-uppercase">LEAGUE</span>
+                            </span>
+                          </div>
+                          <div class="desc-bottom position-absolute">
+                            <span class="fg-contrast-inverse fw-bold fs-lg"
+                              >Epic Gaming League</span
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3 flex-grow-1">
+                      <div class="image-card position-relative overflow-hidden">
+                        <div class="image-inner">
+                          <img
+                            src="images/latest-games/latest-games-8.png"
+                            class="w-100 d-block"
+                            alt="Cyber Run 2099"
+                          />
+                        </div>
+                        <div class="card-layer">
+                          <div
+                            class="desc-top position-absolute d-flex align-items-center gap-4 fs-xs"
+                          >
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-rocket"></i>
+                              <span class="text-uppercase">SPACE</span>
+                            </span>
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-globe"></i>
+                              <span class="text-uppercase">EXPLORATION</span>
+                            </span>
+                          </div>
+                          <div class="desc-bottom position-absolute">
+                            <span class="fg-contrast-inverse fw-bold fs-lg"
+                              >Cyber Run 2099</span
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3 flex-grow-1">
+                      <div class="image-card position-relative overflow-hidden">
+                        <div class="image-inner">
+                          <img
+                            src="images/latest-games/latest-games-9.png"
+                            class="w-100 d-block"
+                            alt="Cloveland Quest"
+                          />
+                        </div>
+                        <div class="card-layer">
+                          <div
+                            class="desc-top position-absolute d-flex align-items-center gap-4 fs-xs"
+                          >
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-hat-wizard"></i>
+                              <span class="text-uppercase">ACTION</span>
+                            </span>
+                            <span
+                              class="rounded-pill py-3 px-5 d-flex justify-content-center align-items-center gap-3"
+                            >
+                              <i class="fa-solid fa-dungeon"></i>
+                              <span class="text-uppercase">FUTURISTIC</span>
+                            </span>
+                          </div>
+                          <div class="desc-bottom position-absolute">
+                            <span class="fg-contrast-inverse fw-bold fs-lg"
+                              >Cloveland Quest</span
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="d-flex justify-content-center gap-9 flex-column flex-md-row"
+            >
+              <div class="carousel-nav-group">
+                <button
+                  id="prev-game"
+                  class="btn-icon prev-game-btn"
+                  type="button"
+                  data-bs-target="#carouselExampleContent"
+                  data-bs-slide="prev"
+                  aria-label="Previous games"
+                >
+                  <i class="fa-solid fa-arrow-left fs-lg"></i>
+                </button>
+                <button
+                  id="next-game"
+                  class="btn-icon next-game-btn"
+                  type="button"
+                  data-bs-target="#carouselExampleContent"
+                  data-bs-slide="next"
+                  aria-label="Next games"
+                >
+                  <i class="fa-solid fa-arrow-right fs-lg"></i>
+                </button>
+              </div>
+              <button type="button" class="btn text-uppercase view">
+                view all games
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- end our games -->
+
+      <!-- start what we do -->
+      <section class="actions py-section" id="scroll3">
+        <div class="container">
+          <div class="title text-center mb-10">
+            <span class="text-uppercase butterfly px-2">WHAT WE DO</span>
+            <h2 class="text-capitalize fs-4xl pt-5">
+              More Than Just Games<br />
+              We Build <span>Interactive</span> Journeys
+            </h2>
+          </div>
+          <div
+            class="actions-content mb-9 d-flex flex-column row-gap-5 position-relative"
+          >
+            <div class="row gy-5">
+              <div class="col-6 col-lg-3">
+                <div
+                  class="action-card overflow-hidden position-relative text-center px-10 py-12 rounded-9 d-flex flex-column align-items-center justify-content-center"
+                >
+                  <div
+                    class="px-6 py-7 icon d-flex text-center justify-content-center align-items-center rounded-9"
+                  >
+                    <i class="fa-solid fa-desktop fs-lg fw-bold"></i>
+                  </div>
+                  <h3 class="mt-6 fg-white fs-lg fw-bold">
+                    PC Game<br />
+                    Development
+                  </h3>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div
+                  class="action-card overflow-hidden position-relative text-center px-10 py-12 rounded-9 d-flex flex-column align-items-center justify-content-center"
+                >
+                  <div
+                    class="px-6 py-7 icon d-flex text-center justify-content-center align-items-center rounded-9"
+                  >
+                    <i class="fa-solid fa-mobile-screen-button fs-lg"></i>
+                  </div>
+                  <h3 class="mt-6 fg-white fs-lg fw-bold">
+                    Mobile Game<br />
+                    Development
+                  </h3>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div
+                  class="action-card-image overflow-hidden rounded-9 d-flex flex-grow-1"
+                >
+                  <img
+                    src="images/what-we-do/what-we-do-1.png"
+                    class="w-100 object-fit-cover d-block"
+                    alt="Game development studio"
+                  />
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div
+                  class="action-card overflow-hidden position-relative text-center px-10 py-12 rounded-9 d-flex flex-column align-items-center justify-content-center"
+                >
+                  <div
+                    class="px-6 py-7 icon d-flex text-center justify-content-center align-items-center rounded-9"
+                  >
+                    <i class="fa-solid fa-vr-cardboard fs-lg"></i>
+                  </div>
+                  <h3 class="mt-6 fg-white fs-lg fw-bold">
+                    AR/VR<br />
+                    Solutions
+                  </h3>
+                </div>
+              </div>
+            </div>
+
+            <div class="row gy-5">
+              <div class="col-6 col-lg-3">
+                <div
+                  class="action-card overflow-hidden position-relative text-center px-10 py-12 rounded-9 d-flex flex-column align-items-center justify-content-center"
+                >
+                  <div
+                    class="px-6 py-7 icon d-flex text-center justify-content-center align-items-center rounded-9"
+                  >
+                    <i class="fa-solid fa-cubes fs-lg"></i>
+                  </div>
+                  <h3 class="mt-6 fg-white fs-lg fw-bold">
+                    AR/VR<br />
+                    Design
+                  </h3>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div
+                  class="action-card-image overflow-hidden rounded-9 d-flex flex-grow-1"
+                >
+                  <img
+                    src="images/what-we-do/what-we-do-2.png"
+                    class="w-100 object-fit-cover d-block"
+                    alt="Interactive 3D gaming experience"
+                  />
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div
+                  class="action-card overflow-hidden position-relative text-center px-10 py-12 rounded-9 d-flex flex-column align-items-center justify-content-center"
+                >
+                  <div
+                    class="px-6 py-7 icon d-flex text-center justify-content-center align-items-center rounded-9"
+                  >
+                    <i class="fa-brands fa-playstation fs-lg"></i>
+                  </div>
+                  <h3 class="mt-6 fg-white fs-lg fw-bold">
+                    PS4 Game<br />
+                    Development
+                  </h3>
+                </div>
+              </div>
+              <div class="col-6 col-lg-3">
+                <div
+                  class="action-card overflow-hidden position-relative text-center px-10 py-12 rounded-9 d-flex flex-column align-items-center justify-content-center"
+                >
+                  <div
+                    class="px-6 py-7 icon d-flex text-center justify-content-center align-items-center rounded-9"
+                  >
+                    <i class="fa-solid fa-cube fs-lg"></i>
+                  </div>
+                  <h3 class="mt-6 fg-white fs-lg fw-bold">
+                    3D<br />
+                    Modelings
+                  </h3>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- end what we do -->
+
+      <!-- start moving games -->
+      <section
+        class="moving-games overflow-hidden position-relative py-section"
+      >
+        <div class="container-fluid">
+          <div class="row moving-track-right mb-5">
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-1.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-2.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-3.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-4.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-5.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-6.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-7.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-8.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-9.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-10.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-1.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-3.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <!-- second group -->
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-1.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-2.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-3.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-4.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-5.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-6.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-7.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-8.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-9.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-10.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-1.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-3.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="row moving-track-left pb-10">
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-1.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-2.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-3.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-4.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-5.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-6.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-7.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-8.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-9.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-10.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-1.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-3.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <!-- second group -->
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-1.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-2.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-3.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-4.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-5.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-6.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-7.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-8.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-9.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-10.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-1.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+            <div class="col-3 col-md-2 col-lg-1">
+              <div class="item-game">
+                <img
+                  src="images/logo/logo-3.jpg"
+                  alt=""
+                  class="w-100 rounded-9"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- end moving games -->
+
+      <!-- start our team -->
+      <section class="our-team py-section" id="scroll4">
+        <div class="container">
+          <div class="title text-center mb-10">
+            <span class="text-uppercase fs-lg butterfly px-2">our team</span>
+            <h2 class="text-capitalize fs-4xl pt-3 pb-4">
+              Our Best Team Members
+            </h2>
+            <p class="fs-lg fg-secondary fw-medium">
+              Meet the professional gamers and experts behind our success
+            </p>
+          </div>
+          <div class="row">
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="item-team position-relative rounded-9 overflow-hidden"
+              >
+                <div class="image-inner">
+                  <img
+                    src="images/avatar/avatar-1.png"
+                    alt="Alex Phantom Chen"
+                    class="w-100"
+                  />
+                </div>
+                <div
+                  class="team-content position-absolute d-flex justify-content-center align-items-end px-4 py-7"
+                >
+                  <div class="content-left d-flex flex-column">
+                    <h4 class="fs-lg">Alex "Phantom" Chen</h4>
+                    <span class="top-in-game fs-sm fw-light"
+                      >Pro Player - VALORANT</span
+                    >
+                    <span class="date fs-xs fw-light">World Champion 2023</span>
+                  </div>
+                  <div
+                    class="content-right d-flex align-items-center justify-content-end"
+                  >
+                    <span class="nickname fs-md fw-semibold py-5">PHANTOM</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="item-team position-relative rounded-9 overflow-hidden"
+              >
+                <div class="image-inner">
+                  <img
+                    src="images/avatar/avatar-2.png"
+                    alt="Ali Nova Ahmed"
+                    class="w-100"
+                  />
+                </div>
+                <div
+                  class="team-content position-absolute d-flex justify-content-center align-items-end px-4 py-7"
+                >
+                  <div class="content-left d-flex flex-column">
+                    <h4 class="fs-lg">Ali "Nova" Ahmed</h4>
+                    <span class="top-in-game fs-sm fw-light"
+                      >Pro Player - League of Legends</span
+                    >
+                    <span class="date fs-xs fw-light">MVP 2023 Season</span>
+                  </div>
+                  <div
+                    class="content-right d-flex align-items-center justify-content-end"
+                  >
+                    <span class="nickname fs-md fw-semibold py-5">NOVA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="item-team position-relative rounded-9 overflow-hidden"
+              >
+                <div class="image-inner">
+                  <img
+                    src="images/avatar/avatar-3.png"
+                    alt="Marcus Viper Rodriguez"
+                    class="w-100"
+                  />
+                </div>
+                <div
+                  class="team-content position-absolute d-flex justify-content-center align-items-end px-4 py-7"
+                >
+                  <div class="content-left d-flex flex-column">
+                    <h4 class="fs-lg">Marcus "Viper" Rodriguez</h4>
+                    <span class="top-in-game fs-sm fw-light"
+                      >Head Coach - CS:GO</span
+                    >
+                    <span class="date fs-xs fw-light">5x Major Winner</span>
+                  </div>
+                  <div
+                    class="content-right d-flex align-items-center justify-content-end"
+                  >
+                    <span class="nickname fs-md fw-semibold py-5">VIPER</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="item-team position-relative rounded-9 overflow-hidden"
+              >
+                <div class="image-inner">
+                  <img
+                    src="images/avatar/avatar-4.png"
+                    alt="Seif Saga Usama"
+                    class="w-100"
+                  />
+                </div>
+                <div
+                  class="team-content position-absolute d-flex justify-content-center align-items-end px-4 py-7"
+                >
+                  <div class="content-left d-flex flex-column">
+                    <h4 class="fs-lg">Seif "Saga" Usama</h4>
+                    <span class="top-in-game fs-sm fw-light"
+                      >Strategic Analyst</span
+                    >
+                    <span class="date fs-xs fw-light">Data Science Expert</span>
+                  </div>
+                  <div
+                    class="content-right d-flex align-items-center justify-content-end"
+                  >
+                    <span class="nickname fs-md fw-semibold py-5">SAGA</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="item-team position-relative rounded-9 overflow-hidden"
+              >
+                <div class="image-inner">
+                  <img
+                    src="images/avatar/avatar-5.png"
+                    alt="Jake Storm Wilson"
+                    class="w-100"
+                  />
+                </div>
+                <div
+                  class="team-content position-absolute d-flex justify-content-center align-items-end px-4 py-7"
+                >
+                  <div class="content-left d-flex flex-column">
+                    <h4 class="fs-lg">Jake "Storm" Wilson</h4>
+                    <span class="top-in-game fs-sm fw-light"
+                      >Pro Player - Apex Legends</span
+                    >
+                    <span class="date fs-xs fw-light">Rising Star 2023</span>
+                  </div>
+                  <div
+                    class="content-right d-flex align-items-center justify-content-end"
+                  >
+                    <span class="nickname fs-md fw-semibold py-5">STORM</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="item-team position-relative rounded-9 overflow-hidden"
+              >
+                <div class="image-inner">
+                  <img
+                    src="images/avatar/avatar-6.png"
+                    alt="David Titan Park"
+                    class="w-100"
+                  />
+                </div>
+                <div
+                  class="team-content position-absolute d-flex justify-content-center align-items-end px-4 py-7"
+                >
+                  <div class="content-left d-flex flex-column">
+                    <h4 class="fs-lg">David "Titan" Park</h4>
+                    <span class="top-in-game fs-sm fw-light"
+                      >Team Captain - Dota 2</span
+                    >
+                    <span class="date fs-xs fw-light"
+                      >The International Winner</span
+                    >
+                  </div>
+                  <div
+                    class="content-right d-flex align-items-center justify-content-end"
+                  >
+                    <span class="nickname fs-md fw-semibold py-5">TITAN</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="item-team position-relative rounded-9 overflow-hidden"
+              >
+                <div class="image-inner">
+                  <img
+                    src="images/avatar/avatar-7.png"
+                    alt="Khaled Phoenix Ali"
+                    class="w-100"
+                  />
+                </div>
+                <div
+                  class="team-content position-absolute d-flex justify-content-center align-items-end px-4 py-7"
+                >
+                  <div class="content-left d-flex flex-column">
+                    <h4 class="fs-lg">Khaled "Phoenix" Ali</h4>
+                    <span class="top-in-game fs-sm fw-light"
+                      >Content Creator</span
+                    >
+                    <span class="date fs-xs fw-light">2M+ Followers</span>
+                  </div>
+                  <div
+                    class="content-right d-flex align-items-center justify-content-end"
+                  >
+                    <span class="nickname fs-md fw-semibold py-5">PHOENIX</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+              <div
+                class="item-team position-relative rounded-9 overflow-hidden"
+              >
+                <div class="image-inner">
+                  <img
+                    src="images/avatar/avatar-8.png"
+                    alt="Ryan Ghost Miller"
+                    class="w-100"
+                  />
+                </div>
+                <div
+                  class="team-content position-absolute d-flex justify-content-center align-items-end px-4 py-7"
+                >
+                  <div class="content-left d-flex flex-column">
+                    <h4 class="fs-lg">Ryan "Ghost" Miller</h4>
+                    <span class="top-in-game fs-sm fw-light">Team Manager</span>
+                    <span class="date fs-xs fw-light">Operations Lead</span>
+                  </div>
+                  <div
+                    class="content-right d-flex align-items-center justify-content-end"
+                  >
+                    <span class="nickname fs-md fw-semibold py-5">GHOST</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- end our team -->
+
+      <!-- start contact -->
+      <section class="contact py-section" id="scroll5">
+        <div class="container">
+          <div class="title text-center mb-10">
+            <span class="text-uppercase fs-lg butterfly">CONTACT US</span>
+            <h2 class="text-capitalize fs-4xl pt-3 pb-4">Get In Touch</h2>
+            <p class="fs-lg fg-secondary fw-medium">
+              Have questions or need support? We're here to help!
+            </p>
+          </div>
+          <div class="contact-content">
+            <div class="row gx-12 gy-9">
+              <div class="col-lg-6 d-flex flex-column row-gap-7">
+                <div
+                  class="contact-item d-flex align-items-center rounded-5 px-5 px-md-10 pt-10 pb-12"
+                >
+                  <div class="icon-contact">
+                    <i class="fa-solid fa-location-dot fg-black fs-xl"></i>
+                  </div>
+                  <div class="icon-desc">
+                    <h5 class="contact-title">Our Location</h5>
+                    <p class="contact-detail">
+                      123 Gaming Street, Esports City, EC 12345
+                    </p>
+                  </div>
+                </div>
+
+                <div
+                  class="contact-item d-flex align-items-center rounded-5 px-5 px-md-10 pt-10 pb-12"
+                >
+                  <div class="icon-contact">
+                    <i class="fa-solid fa-phone fg-black fs-xl"></i>
+                  </div>
+                  <div class="icon-desc">
+                    <h5 class="contact-title">Phone Number</h5>
+                    <p class="contact-detail">+1 (555) 123-4567</p>
+                  </div>
+                </div>
+
+                <div
+                  class="contact-item d-flex align-items-center rounded-5 px-5 px-md-10 pt-10 pb-12"
+                >
+                  <div class="icon-contact">
+                    <i class="fa-solid fa-envelope fg-black fs-xl"></i>
+                  </div>
+                  <div class="icon-desc">
+                    <h5 class="contact-title">Email Address</h5>
+                    <p class="contact-detail">contact@gamearena.com</p>
+                  </div>
+                </div>
+
+                <div class="community">
+                  <h5 class="community-title">Join Our Community</h5>
+                  <p class="community-desc">
+                    Connect with us on social media for the latest updates
+                  </p>
+                  <ul class="community-icons">
+                    <li>
+                      <span class="community-icon-btn" aria-label="Discord"
+                        ><i class="fa-brands fa-discord"></i
+                      ></span>
+                    </li>
+                    <li>
+                      <span class="community-icon-btn" aria-label="X Twitter"
+                        ><i class="fa-brands fa-x-twitter"></i
+                      ></span>
+                    </li>
+                    <li>
+                      <span class="community-icon-btn" aria-label="Instagram"
+                        ><i class="fa-brands fa-instagram"></i
+                      ></span>
+                    </li>
+                    <li>
+                      <span class="community-icon-btn" aria-label="YouTube"
+                        ><i class="fa-brands fa-youtube"></i
+                      ></span>
+                    </li>
+                  </ul>
+                </div>
+              </div>
+
+              <div class="col-lg-6">
+                <div class="register">
+                  <div class="form position-relative">
+                    <h5 class="fs-xl fw-bold pb-5">Send us a Message</h5>
+                    <form class="d-flex flex-column row-gap-6">
+                      <div
+                        class="name d-flex flex-column flex-md-row align-items-md-center gap-4 gap-md-6"
+                      >
+                        <div class="first-name flex-grow-1">
+                          <label for="fname" class="pb-2">First Name</label>
+                          <input
+                            type="text"
+                            name="fisrtname"
+                            id="fname"
+                            class="d-block w-100"
+                            placeholder="Your first name"
+                          />
+                        </div>
+                        <div class="last-name flex-grow-1">
+                          <label for="lname" class="pb-2">Last Name</label>
+                          <input
+                            type="text"
+                            name="lastname"
+                            id="lname"
+                            class="d-block w-100"
+                            placeholder="Your last name"
+                          />
+                        </div>
+                      </div>
+                      <div class="email-field">
+                        <label for="email" class="pb-2">Email Address</label>
+                        <input
+                          type="email"
+                          name="email"
+                          id="email"
+                          class="d-block w-100"
+                          placeholder="your.email@example.com"
+                        />
+                      </div>
+                      <div class="subject-field">
+                        <label for="sub" class="pb-2">Subject</label>
+                        <select name="subject" id="sub" class="d-block w-100">
+                          <option value="General Inquiry">
+                            General Inquiry
+                          </option>
+                          <option value="Tournament Support">
+                            Tournament Support
+                          </option>
+                          <option value="Technical Issue">
+                            Technical Issue
+                          </option>
+                          <option value="Partnership">Partnership</option>
+                          <option value="Media Request">Media Request</option>
+                        </select>
+                      </div>
+                      <div class="message-field">
+                        <label for="message" class="pb-2">Message</label>
+                        <textarea
+                          name="message"
+                          id="message"
+                          rows="4"
+                          class="d-block w-100"
+                          placeholder="Tell us how we can help you..."
+                        ></textarea>
+                      </div>
+                      <div
+                        class="checkbox d-flex column-gap-4 align-items-center"
+                      >
+                        <input
+                          type="checkbox"
+                          name="subscribe"
+                          id="subscribe"
+                          class="bg-light"
+                        />
+                        <span class="fs-sm fg-secondary"
+                          >Subscribe to our newsletter for gaming updates</span
+                        >
+                      </div>
+                      <div class="button">
+                        <button
+                          type="submit"
+                          class="btn-solid fs-md d-block w-100 d-flex justify-content-center align-items-center"
+                        >
+                          <span>Send Message</span>
+                          <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                      </div>
+                    </form>
+                  </div>
+                  <div
+                    class="form-stats d-flex justify-content-around align-items-center"
+                  >
+                    <div class="support text-center">
+                      <h6 class="fs-xl">24/7</h6>
+                      <span class="fg-secondary fs-xs">Support Available</span>
+                    </div>
+                    <div class="average text-center">
+                      <h6 class="fs-xl">&lt;1hr</h6>
+                      <span class="fg-secondary fs-xs">Average Response</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- end contact -->
+    </main>
+
+    <!-- start footer -->
+    <footer class="py-section">
+      <div class="container">
+        <div class="row footer-top pb-12">
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="footer-item d-flex flex-column row-gap-6">
+              <div class="title-footer d-flex column-gap-4 align-items-center">
+                <i class="fa-solid fa-gamepad fs-lg brand-icon"></i>
+                <span class="fs-lg">GameArena</span>
+              </div>
+              <p class="fg-secondary fs-sm">
+                The ultimate destination for competitive gaming, esports
+                tournaments, and gaming community.
+              </p>
+              <ul class="list-unstyled d-flex align-items-center column-gap-4">
+                <li>
+                  <a href="https://x.com/"
+                    ><i class="fa-brands fa-x-twitter fs-lg fg-secondary"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="https://www.facebook.com/"
+                    ><i class="fa-brands fa-facebook fs-lg fg-secondary"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="https://www.instagram.com/"
+                    ><i class="fa-brands fa-instagram fs-lg fg-secondary"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="https://www.youtube.com/"
+                    ><i class="fa-brands fa-youtube fs-lg fg-secondary"></i
+                  ></a>
+                </li>
+                <li>
+                  <a href="https://www.twitch.tv/"
+                    ><i class="fa-brands fa-twitch fs-lg fg-secondary"></i
+                  ></a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="footer-item d-flex flex-column row-gap-6">
+              <div class="title-footer d-flex column-gap-4 align-items-center">
+                <h6 class="fs-lg fw-bold">Games</h6>
+              </div>
+              <ul
+                class="list-unstyled d-flex flex-column align-items-start row-gap-4"
+              >
+                <li><a href="#scroll2" class="fg-secondary">VALORANT</a></li>
+                <li>
+                  <a href="#scroll2" class="fg-secondary">League of Legends</a>
+                </li>
+                <li><a href="#scroll2" class="fg-secondary">CS:GO</a></li>
+                <li><a href="#scroll2" class="fg-secondary">Dota 2</a></li>
+                <li>
+                  <a href="#scroll2" class="fg-secondary">Apex Legends</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="footer-item d-flex flex-column row-gap-6">
+              <div class="title-footer d-flex column-gap-4 align-items-center">
+                <h6 class="fs-lg fw-bold">Tournaments</h6>
+              </div>
+              <ul
+                class="list-unstyled d-flex flex-column align-items-start row-gap-4"
+              >
+                <li><a href="#" class="fg-secondary">Upcoming Events</a></li>
+                <li><a href="#" class="fg-secondary">Live Matches</a></li>
+                <li><a href="#" class="fg-secondary">Results</a></li>
+                <li><a href="#" class="fg-secondary">Rankings</a></li>
+                <li><a href="#" class="fg-secondary">Schedule</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <div class="footer-item d-flex flex-column row-gap-6">
+              <div class="title-footer d-flex column-gap-4 align-items-center">
+                <h6 class="fs-lg fw-bold">Support</h6>
+              </div>
+              <ul
+                class="list-unstyled d-flex flex-column align-items-start row-gap-4"
+              >
+                <li><a href="#" class="fg-secondary">Help Center</a></li>
+                <li><a href="#" class="fg-secondary">Contact Us</a></li>
+                <li><a href="#" class="fg-secondary">Bug Reports</a></li>
+                <li><a href="#" class="fg-secondary">Feature Requests</a></li>
+                <li>
+                  <a href="#" class="fg-secondary">Community Guidelines</a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="footer-bottom d-flex flex-column flex-lg-row justify-content-between pt-12"
+        >
+          <div class="rights">
+            <p class="fs-sm fg-secondary">
+              &copy; 2025 GameArena. All rights reserved.
+            </p>
+          </div>
+          <ul class="d-flex list-unstyled column-gap-5">
+            <li><a href="#" class="fg-secondary">Privacy Policy</a></li>
+            <li><a href="#" class="fg-secondary">Terms of Service</a></li>
+            <li><a href="#" class="fg-secondary">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+    <!-- end footer -->
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
